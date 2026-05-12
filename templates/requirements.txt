@@ -1,0 +1,4 @@
+# Extra Python deps installed into the Odoo image. Add project libs here.
+debugpy
+pycountry
+html5lib

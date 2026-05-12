@@ -1,0 +1,9 @@
+# Repo-local junk.
+.DS_Store
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+!templates/.vscode/
+!templates/.vscode/launch.json
+*.swp
